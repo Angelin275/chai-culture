@@ -1,0 +1,225 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #f8f4ef;
+  color: #3b2b1f;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #2b1b12;
+}
+
+.logo {
+  height: 60px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: #d4af37;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.hero {
+  height: 80vh;
+  background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+              url('../images/tea1.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: #f5e6c8;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.tagline {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.coming-soon {
+  border: 2px solid #d4af37;
+  padding: 12px 30px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.products {
+  padding: 60px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.product-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card span {
+  display: block;
+  margin-top: 10px;
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.content {
+  padding: 80px;
+  text-align: center;
+}
+
+footer {
+  background: #2b1b12;
+  color: #d4af37;
+  text-align: center;
+  padding: 20px;
+}
+.contact-subtext {
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #2b1b12;
+  color: #d4af37;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.contact-form button:hover {
+  background: #3b2b1f;
+}
+
+.form-status {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* =========================
+   MOBILE RESPONSIVE STYLES
+========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin-top: 15px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .tagline {
+    font-size: 16px;
+  }
+
+  .hero {
+    height: 60vh;
+    padding: 20px;
+  }
+
+  .products {
+    padding: 30px 15px;
+  }
+
+  .content {
+    padding: 40px 20px;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+  }
+
+  .contact-form button {
+    font-size: 15px;
+  }
+}
